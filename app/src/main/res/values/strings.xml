@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">Антимошенник</string>
+    <string name="service_name">Антимошенник — слежение за уведомлениями</string>
+    <string name="hero_ready">Защита включена</string>
+    <string name="hero_partial">Настройте доступы для полной защиты</string>
+    <string name="hero_subtitle">Проверка SMS, уведомлений, ссылок и звонков на устройстве</string>
+    <string name="onboarding_title">Что включить для полной защиты</string>
+    <string name="onboarding_message">Сначала выдайте только нужные разрешения. Никакие облачные проверки в релизной версии не обязательны.</string>
+
+    <string name="section_permissions">Разрешения</string>
+    <string name="permission_granted">Разрешено</string>
+    <string name="permission_action_open">Открыть</string>
+    <string name="permission_action_allow">Дать</string>
+    <string name="permission_sms_title">Чтение SMS</string>
+    <string name="permission_sms_description">Проверка входящих SMS на мошенничество</string>
+    <string name="permission_post_notifications_title">Системные уведомления</string>
+    <string name="permission_post_notifications_description">Нужно, чтобы приложение показывало предупреждения</string>
+    <string name="permission_notification_access_title">Доступ к уведомлениям</string>
+    <string name="permission_notification_access_description">Анализ текста уведомлений из Telegram, WhatsApp и других приложений</string>
+    <string name="permission_call_data_title">Телефон и контакты</string>
+    <string name="permission_call_data_description">История звонков, состояние телефона и список контактов для проверки входящих вызовов</string>
+    <string name="permission_microphone_title">Микрофон</string>
+    <string name="permission_microphone_description">Распознавание речи рядом с микрофоном во время звонка</string>
+
+    <string name="section_calls">Защита звонков</string>
+    <string name="call_screening_missing_title">Назначьте приложение как определитель номера и спама</string>
+    <string name="call_screening_missing_description">Без этой системной роли проверка входящих звонков до ответа не запустится.</string>
+    <string name="call_screening_open_settings">Выдать роль</string>
+    <string name="call_toggle_pre_answer_title">Проверка до ответа</string>
+    <string name="call_toggle_pre_answer_description">ML-скоринг входящего номера и истории звонков</string>
+    <string name="call_toggle_auto_block_title">Автоблокировка</string>
+    <string name="call_toggle_auto_block_description">Сбрасывать звонок только при высоком риске</string>
+    <string name="call_toggle_in_call_title">Анализ речи во время звонка</string>
+    <string name="call_toggle_in_call_description">Локальное распознавание речи через микрофон во время разговора</string>
+    <string name="call_speech_unavailable">На этом устройстве системное распознавание речи недоступно.</string>
+
+    <string name="section_self_test">Самопроверка</string>
+    <string name="self_test_description">Проверить, что модель распознаёт безопасные и опасные сообщения</string>
+    <string name="self_test_run">Запуск</string>
+    <string name="self_test_running">Идёт…</string>
+    <string name="self_test_scam_sender">Тест: мошеннический пример</string>
+    <string name="self_test_safe_sender">Тест: безопасный пример</string>
+
+    <string name="section_alerts">Обнаруженные угрозы</string>
+    <string name="clear_alerts">Очистить</string>
+    <string name="no_alerts">Подозрительных событий пока нет</string>
+    <string name="no_alerts_hint">После проверки SMS, уведомлений или звонков здесь появится история предупреждений.</string>
+
+    <string name="risk_high">Высокий риск</string>
+    <string name="risk_medium">Средний риск</string>
+    <string name="risk_low">Низкий риск</string>
+    <string name="unknown_sender">Неизвестный отправитель</string>
+    <string name="incoming_call_content">Входящий звонок</string>
+    <string name="empty_message">(пустое сообщение)</string>
+    <string name="alert_reason_prefix">Причина: %1$s</string>
+    <string name="notification_channel_name">Предупреждения о мошенничестве</string>
+    <string name="notification_channel_description">Предупреждения о подозрительных SMS, сообщениях и звонках</string>
+    <string name="notification_title">Предупреждение: %1$s</string>
+    <string name="notification_big_text">Источник: %1$s\nОтправитель: %2$s\n%3$s</string>
+
+    <string name="source_sms">SMS</string>
+    <string name="source_call">Звонок до ответа</string>
+    <string name="source_call_live">Разговор</string>
+    <string name="source_self_test">Самопроверка</string>
+
+    <string name="reason_hidden_number">Скрытый номер</string>
+    <string name="reason_not_in_contacts">Номера нет в контактах</string>
+    <string name="reason_voip_prefix">Похож на VoIP или сервисный номер</string>
+    <string name="reason_suspicious_prefix">Подозрительный префикс номера</string>
+    <string name="reason_unknown_country">Неизвестный код страны</string>
+    <string name="reason_rapid_repeated_calls">Частые повторные звонки за короткое время</string>
+    <string name="reason_repeated_calls">Повторный звонок за короткий промежуток</string>
+    <string name="reason_frequent_unknown_caller">Частые звонки от незнакомого номера</string>
+    <string name="reason_ml_detected">ML-модель видит признаки мошенничества</string>
+    <string name="reason_suspicious_link">Обнаружена подозрительная ссылка</string>
+    <string name="reason_local_ml_unavailable">Локальная модель недоступна</string>
+    <string name="reason_cloud_disabled">Облачная проверка отключена</string>
+    <string name="reason_no_risk_signals">Явных признаков риска не найдено</string>
+
+    <string name="in_call_channel_name">Анализ звонка</string>
+    <string name="in_call_channel_description">Антимошенник анализирует речь во время звонка</string>
+    <string name="in_call_notification_text">Идёт локальный анализ речи во время звонка</string>
+</resources>

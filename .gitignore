@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local machine config
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Native / build intermediates
+.externalNativeBuild/
+.cxx/
+
+# Captures
+captures/
+
+# APK / AAB outputs
+*.apk
+*.aab
+
+# Logs
+*.log
